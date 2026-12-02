@@ -1,0 +1,10 @@
+# Install a matching CUDA-enabled torch/torchvision build for your platform.
+# Google Colab GPU runtimes normally already include them.
+torch>=2.4
+torchvision>=0.19
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+scikit-learn>=1.3
+Pillow>=10.0
+streamlit>=1.32
